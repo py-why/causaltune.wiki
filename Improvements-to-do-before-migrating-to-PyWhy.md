@@ -57,6 +57,16 @@ the advanced causal inference models allow impact estimation as a function of cu
 
 > As next steps, I propose that we start working on these points together. If you agree with these comments, you may start updating the current auto-causality repo, especially the docs. After we've reached a consensus on these points, I suggest that we can do another py-why public meeting where the updated library is presented, during which we can also discuss the specifics of the actual move to py-why (if everyone agrees). Of course, this is contingent on consensus on the above points.
 
+# Example notebooks to add/revise 
+Some of these already exist but could use a refresh, others need to be added/adapted from internal versions
+
+1. Randomized assignment CATE notebook, include Shapley values 
+1. Notebook on ERUPT to estimate avg outcome given random assignment
+1. Notebook with confidence intervals generation, fit limited set of estimators
+1. Notebook on propensity function choice/observational CATE
+1. Notebook on IV models 
+1. (Notebook on analyzing A/B tests specifically, with wise-pizza)
+
 # To do at a later stage: 
 
 ## Refutations
