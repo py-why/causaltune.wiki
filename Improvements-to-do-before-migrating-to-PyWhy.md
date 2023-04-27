@@ -48,7 +48,7 @@ the advanced causal inference models allow impact estimation as a function of cu
 "Here feature availablity is assumed to be randomized, which lets us use it as an instrumental variable."
 * Somewhere in the readme, it will be good to mention something like this: "Just like DoWhy and EconML, we assume that the causal graph provided by the user accurately describes the data-generating process (e.g., for CATE estimation, the list of backdoor variables under the graph/confounding variables provided by the user do reflect all sources of confounding between the treatment and the outcome). The validation methods in auto-causality cannot catch such violations and therefore this is an important assumption.
 
-Two basic principles that every library in py-why needs to satisfy
+# Two basic principles that every library in py-why needs to satisfy
 - open governance structure, allowing PRs from others, open to new methods 
       - Question to Emre, Amit, Peter: Could you possibly spell out what "open governance structure" means and implies?
 - commitment to inter-operability with the py-why/dowhy api which is WIP and is being changed. This is to ensure that users get a seamless experience using any of the pywhy tools.
