@@ -19,7 +19,10 @@ So our suggestion is to make the assumptions and limitations of each method expl
 METHODS
 It will be good to add docstrings for all user-facing classes/functions. 
 
-You can refer to DoWhy docs for examples, explaining the method's details (summary on how it works) and arguments expected for each method. Within the summary, here are some assumptions to add.
+You can refer to DoWhy docs for examples, explaining the method's details (summary on how it works) and arguments expected for each method. 
+# 4. Readme/docs
+
+Within the summary, here are some assumptions to add.
 - ERUPT
 	- Assumes that an evaluating dataset/policy is available that is either random or the propensity to treat is known. 
 	- If the propensity to treat is unknown, quality of evaluation depends on the accuracy of the propensity score model.
@@ -36,7 +39,7 @@ You can refer to DoWhy docs for examples, explaining the method's details (summa
 
 - I also saw a shap module. Not sure how that is used. 
 
-# 4. Readme/docs
+
 
 With the motivation to avoid over-promising and clearly communicating the capabilities of the library, the readme and other docs may also specify how to interpret the results of an auto-causality analysis. 
 E.g., we can presumably make stronger conclusions with randomized experiment data versus observational data. For observational data, what are the assumptions that still need to be tested?
